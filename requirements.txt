@@ -78,7 +78,7 @@ grilops==0.10.3
 grpc-interceptor==0.15.4
 grpcio==1.67.1
 grpcio-status==1.62.3
-h11==0.14.0
+h11==0.16.0
 h5netcdf==1.4.0
 h5py==3.12.1
 html5lib==1.1
