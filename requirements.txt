@@ -255,7 +255,7 @@ typer==0.12.5
 types-Deprecated==1.2.9.20240311
 typing_extensions==4.12.2
 tzdata==2024.1
-urllib3==2.2.3
+urllib3==2.5.0
 uvicorn==0.32.1
 uvloop==0.21.0
 wandb==0.18.7
