@@ -162,7 +162,7 @@ PuLP==2.9.0
 py-cpuinfo==9.0.0
 pyairports==2.1.1
 pyarrow==17.0.0
-pyasn1==0.6.1
+pyasn1==0.6.2
 pyasn1_modules==0.4.1
 pycosat==0.6.6
 pycountry==24.6.1
